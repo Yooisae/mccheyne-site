@@ -1,0 +1,63 @@
+<!doctype html>
+<!-- 법률 검토 전 초안 -->
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>개인정보처리방침 - 맥체인 통독</title><style>:root{--bg:#F2F0EB;--card:#fff;--text:#27251F;--head:#1E3932;--sub:#5A554C;--border:#E4E1D8;--accent:#00704A}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 -apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}main{max-width:720px;margin:0 auto;padding:24px 16px 48px}h1{color:var(--head);font-size:1.5rem}h2{color:var(--head);font-size:1.15rem;margin-top:2rem}a{color:var(--accent)}table{width:100%;border-collapse:collapse;background:var(--card);font-size:.92rem}th,td{border:1px solid var(--border);padding:8px;text-align:left;vertical-align:top}th{background:#F7F6F2}.btn{display:block;background:var(--accent);color:#fff;text-decoration:none;text-align:center;padding:14px;border-radius:12px;margin:12px 0}.sub{color:var(--sub);font-size:.9rem}</style></head><body><main>
+<h1>개인정보처리방침</h1>
+<p>유이새(이하 "운영자")는 "맥체인 통독" 앱(이하 "서비스")을 제공하며, 개인정보 보호법에 따라 이용자의 개인정보를 보호합니다. 시행일: 2026-12-03</p>
+
+<h2>1. 수집하는 개인정보 항목과 목적</h2>
+<table><tr><th>항목</th><th>목적</th><th>구분</th></tr>
+<tr><td>카카오 회원번호 또는 Apple 사용자 식별자</td><td>회원 식별, 로그인</td><td>필수</td></tr>
+<tr><td>이메일</td><td>계정 식별, 문의 응대. Apple로 로그인할 때 "이메일 가리기"를 선택하면 Apple이 제공하는 중계 주소가 수집됩니다.</td><td>필수</td></tr>
+<tr><td>닉네임</td><td>교회·소그룹 내 표시</td><td>필수</td></tr>
+<tr><td>프로필 사진</td><td>프로필 표시 (카카오 로그인 시 제공되는 경우)</td><td>선택</td></tr>
+<tr><td>교회·소그룹 소속, 진도 공유 설정(공유 여부)</td><td>소속 공동체의 진도 공유</td><td>필수 (민감정보 별도 동의)</td></tr>
+<tr><td>북마크(성경 장 단위)</td><td>북마크 기능 제공 및 기기 간 동기화</td><td>서비스 이용 중 생성</td></tr>
+<tr><td>민감정보 동의 기록(동의 시각)</td><td>동의 사실의 확인</td><td>동의 시 생성</td></tr>
+<tr><td>통독 진도, 묵상 노트</td><td>통독 기록 제공. 묵상 노트는 본인만 열람합니다.</td><td>서비스 이용 중 생성 (민감정보 별도 동의)</td></tr>
+<tr><td>교회 등록 신청 시 교회 이름, 담당자 이름, 연락처(이메일 또는 전화번호), 예상 인원, 남긴 말</td><td>교회 등록 안내 및 연락</td><td>선택 (신청 시)</td></tr>
+<tr><td>진단 정보(오류 로그, 기기·OS 정보)</td><td>오류 분석 및 서비스 개선. 사용자 계정과 연결하지 않습니다.</td><td>자동 수집</td></tr></table>
+
+<h2>2. 민감정보</h2>
+<p>교회 소속과 신앙 기록(통독 진도, 묵상 노트)은 종교적 신념에 관한 정보로 민감정보에 해당할 수 있어, 일반 개인정보 수집 동의와 별도로 동의를 받습니다. 동의하지 않으면 해당 기능을 이용할 수 없으며, 둘러보기는 가능합니다.</p>
+
+<h2>3. 보유 및 이용 기간</h2>
+<p>회원 탈퇴 시 즉시 삭제합니다. 교회 등록 신청 정보는 신청 처리 후 1년이 지나거나 회원 탈퇴 시 삭제합니다. 교회 관리자의 변경 기록(감사 로그: 변경 시각, 변경한 관리자, 대상 회원, 변경 내용)은 관리자 권한 남용을 확인하기 위해 1년간 보관한 뒤 삭제하며, 회원이 탈퇴하면 기록에서 해당 회원을 가리키는 식별자를 지웁니다. 장애 복구용 백업은 최대 90일 후 삭제됩니다. 법령에 따라 보관해야 하는 정보가 있으면 해당 기간 동안 보관합니다.</p>
+
+<h2>4. 처리 위탁 및 국외 이전</h2>
+<table><tr><th>수탁자</th><th>업무</th><th>보관 위치</th></tr>
+<tr><td>Supabase</td><td>회원·진도·묵상 데이터 저장, 인증</td><td>대한민국 서울 리전 (ap-northeast-2)</td></tr>
+<tr><td>Sentry</td><td>오류 진단 정보 수집</td><td>미국</td></tr></table>
+<p>Sentry로 진단 정보를 보내는 것은 국외 이전에 해당할 수 있으며 내용은 다음과 같습니다.</p>
+<table><tr><th>구분</th><th>내용</th></tr>
+<tr><td>이전받는 자</td><td>Sentry</td></tr>
+<tr><td>이전 국가</td><td>미국</td></tr>
+<tr><td>이전 시기·방법</td><td>앱에서 오류가 발생할 때 네트워크로 전송</td></tr>
+<tr><td>이전 항목</td><td>오류 로그, 기기·OS 정보 (사용자 계정과 연결하지 않음)</td></tr>
+<tr><td>이용 목적</td><td>오류 분석 및 서비스 개선</td></tr>
+<tr><td>보유·이용 기간</td><td>수집일로부터 최대 90일 (이후 자동 삭제)</td></tr></table>
+<h2>4-1. 제3자 제공</h2>
+<p>운영자는 이용자의 개인정보를 제3자에게 제공하지 않습니다. 같은 교회·소그룹 구성원에게는 이용자가 공유를 켠 경우에 한해 통독 진도만 표시됩니다. 소속 교회의 관리자에게는 소그룹·리더 지정을 위해 이용자의 닉네임, 소그룹, 역할(멤버·리더·관리자)이 표시되며 통독 진도·사진·묵상 노트는 표시되지 않습니다.</p>
+<h2>4-2. 자동 수집 장치 및 광고</h2>
+<p>쿠키 등 자동 수집 장치를 사용하지 않으며, 광고 및 행태정보 수집·이용을 하지 않습니다.</p>
+
+<h2>4-3. 파기 절차 및 방법</h2>
+<p>탈퇴 시 데이터베이스의 개인정보를 즉시 삭제합니다. 백업본은 보관 기한(90일)이 지나면 자동으로 삭제됩니다.</p>
+<h2>5. 만 14세 미만 아동</h2>
+<p>서비스는 만 14세 미만 아동의 가입을 받지 않습니다.</p>
+
+<h2>6. 이용자의 권리</h2>
+<p>이용자는 언제든지 개인정보의 열람·정정·삭제·처리정지를 요청할 수 있으며, 앱 &gt; 내 정보 &gt; 회원 탈퇴에서 직접 탈퇴하거나 교회 인스타그램 DM으로 삭제를 요청할 수 있습니다. 앱에서 탈퇴하면 계정과 연결된 데이터가 즉시 삭제되고, 카카오·Apple 로그인 연결도 함께 해제합니다. 자세한 방법은 <a href="delete-account.html">회원 탈퇴 안내</a>를 참고하세요.</p>
+
+<h2>7. 안전성 확보 조치</h2>
+<p>전송 구간 암호화(HTTPS), 행 단위 접근 제어(RLS)로 본인 데이터만 조회되도록 하고, 접근 권한을 최소화합니다.</p>
+
+<h2>8. 개인정보 보호책임자 및 문의</h2>
+<p>개인정보 보호책임자: 운영자(유이새)<br>연락처: <a href="https://www.instagram.com/city.light_church/">교회 인스타그램</a> DM</p>
+
+<h2>9. 권익침해 구제 방법</h2>
+<p>개인정보 침해에 대한 신고·상담은 아래 기관에 문의할 수 있습니다.</p>
+<ul><li>개인정보침해신고센터: 118 (privacy.kisa.or.kr)</li><li>개인정보분쟁조정위원회: 1833-6972 (kopico.go.kr)</li><li>대검찰청: 1301 (spo.go.kr)</li><li>경찰청: 182 (ecrm.police.go.kr)</li></ul>
+<h2>10. 방침 변경 및 이력</h2>
+<p>내용이 변경되면 시행일과 함께 본 페이지에 공지합니다.</p>
+<ul><li>2026-12-03: 초판 시행</li></ul>
+</main></body></html>
